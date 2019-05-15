@@ -1,0 +1,3 @@
+co2_sensor_driver_rosはCO2センサのデータをROSトピックとして配信するためのROSパッケージです。
+
+対応しているセンサはNDIR式のCO2センサであるMH-Z14AとMH-Z19です。
